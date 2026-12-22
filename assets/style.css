@@ -45,20 +45,20 @@ img{display:block;max-width:100%;height:auto}
 .sechead{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);gap:24px 64px;align-items:end;padding-bottom:56px}
 .sechead p{font-size:20px;line-height:1.5;color:var(--soft);max-width:30em}
 .case{background:var(--bg);color:var(--fg)}
-.case summary{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.25fr) auto auto;column-gap:40px;align-items:center;padding:34px 0;list-style:none;cursor:pointer}
+.case summary{display:grid;grid-template-columns:minmax(0,1fr) auto auto;column-gap:40px;align-items:center;padding:40px 0 36px;list-style:none;cursor:pointer}
 .case summary::-webkit-details-marker{display:none}
 .case h3{font-size:42px;line-height:1.05;font-weight:500;letter-spacing:-.04em}
 .case .kind{display:block;grid-column:1;margin-top:10px;font-size:17px;opacity:.8}
-.case .why{grid-area:1/2/3/3;font-size:19px;line-height:1.45;max-width:27em}
-.dots{grid-area:1/3/3/4;display:flex;padding-right:8px}
+.case .why{grid-column:1;margin-top:18px;font-size:20px;line-height:1.45;max-width:34em;text-wrap:pretty}
+.dots{grid-area:1/2;display:flex;padding-right:8px}
 .dots i{width:34px;height:34px;border-radius:50%;margin-right:-8px;border:3px solid var(--bg)}
-.tog{grid-area:1/4/3/5;display:inline-flex;align-items:center;gap:12px;padding:14px 18px 14px 22px;border-radius:16px;box-shadow:inset 0 0 0 2px currentColor;font-size:17px;transition:background .2s,color .2s}
+.tog{grid-area:1/3;display:inline-flex;align-items:center;gap:12px;padding:14px 18px 14px 22px;border-radius:16px;box-shadow:inset 0 0 0 2px currentColor;font-size:17px;transition:background .2s,color .2s}
 .tog b{font-weight:600}
 summary:hover .tog{background:var(--fg);color:var(--bg)}
 details:not([open]) :is(.kind,.why,.dots,.less),details[open] :is(.more,.v){display:none}
 details:not([open])>.screens{display:none}
 details:not([open])>summary{padding:28px 0}
-details:not([open])>summary h3{grid-column:1/3}
+details:not([open])>summary h3{grid-column:1}
 .screens{display:flex;gap:20px;padding:0 0 76px}
 details[open]>.screens{animation:show .5s cubic-bezier(.2,.7,.2,1)}
 @keyframes show{from{opacity:0;transform:translateY(14px)}}
