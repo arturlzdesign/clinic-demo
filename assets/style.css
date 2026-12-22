@@ -49,7 +49,7 @@ img{display:block;max-width:100%;height:auto}
 .case summary::-webkit-details-marker{display:none}
 .case h3{font-size:42px;line-height:1.05;font-weight:500;letter-spacing:-.04em}
 .case .kind{display:block;grid-column:1;margin-top:10px;font-size:17px;opacity:.8}
-.case .why{grid-column:1;margin-top:18px;font-size:20px;line-height:1.45;max-width:34em;text-wrap:pretty}
+.case .why{grid-column:1;margin-top:18px;font-size:20px;line-height:1.45;max-width:34em;text-wrap:balance}
 .dots{grid-area:1/2;display:flex;padding-right:8px}
 .dots i{width:34px;height:34px;border-radius:50%;margin-right:-8px;border:3px solid var(--bg)}
 .tog{grid-area:1/3;display:inline-flex;align-items:center;gap:12px;padding:14px 18px 14px 22px;border-radius:16px;box-shadow:inset 0 0 0 2px currentColor;font-size:17px;transition:background .2s,color .2s}
