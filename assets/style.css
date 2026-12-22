@@ -165,11 +165,12 @@ dialog[open]{animation:show .3s cubic-bezier(.2,.7,.2,1)}
  .wrap{padding:0 18px}
  h1{font-size:41px;line-height:1.05}h2{font-size:35px}
  .links a:not(:last-child){display:none}
- .top{padding:16px 0}
- .intro{display:block;padding:18px 0 76px}
- .intro .lead{margin-top:18px;font-size:18px}
- .act{margin-top:26px}.btn{flex:1 1 100%}
- .devices{width:calc(100% + 36px);margin:34px -18px 0}
+ .top{padding:12px 0}
+ .intro{display:flex;flex-direction:column;gap:0;align-items:stretch;padding:0 0 60px}
+ .intro h1{font-size:clamp(29px,8.500vw,41px)}
+ .intro .lead{margin-top:14px;font-size:17px;line-height:1.42}
+ .act{margin-top:20px;gap:10px}.btn{flex:1 1 100%;padding:18px 26px}
+ .devices{order:-1;width:min(86%,440px);margin:-2px auto 4px}
  .phone{border-width:4px;border-radius:24px}
  .sec{padding-top:76px}
  .sechead{grid-template-columns:minmax(0,1fr);gap:16px}.about{grid-template-columns:minmax(0,1fr);gap:22px}
